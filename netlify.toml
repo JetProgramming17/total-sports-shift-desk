@@ -1,0 +1,6 @@
+[build.environment]
+  # These NEXT_PUBLIC_* values are intentionally inlined into the browser bundle
+  # by Next.js (the Supabase publishable key is designed to be public), so the
+  # secrets scanner should not treat them as leaked secrets.
+  # SUPABASE_SERVICE_ROLE_KEY is deliberately NOT listed and remains scanned.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,NEXT_PUBLIC_SITE_URL"
